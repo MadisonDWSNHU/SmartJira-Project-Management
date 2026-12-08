@@ -1,0 +1,109 @@
+# ==========================
+# Environment Files
+# ==========================
+.env
+*.env
+.env.*
+!.env.example
+
+# ==========================
+# Python Virtual Environment
+# ==========================
+venv/
+.venv/
+
+# ==========================
+# Python Bytecode
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pydc
+
+# ==========================
+# Build & Distribution
+# ==========================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+logs/
+
+# ==========================
+# IDE / Editor Files
+# ==========================
+# VS Code
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Visual Studio
+.vs/
+
+# ==========================
+# Cache & Temporary Files
+# ==========================
+*.cache
+*.tmp
+*.swp
+*.bak
+.tmp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================
+# Coverage Reports
+# ==========================
+.coverage
+htmlcov/
+
+# ==========================
+# Local Project Config
+# ==========================
+.python-version
+.envrc
+
+# ==========================
+# Pre-commit
+# ==========================
+.pre-commit-config.yaml~
+.pre-commit/
+.pre-commit-cache/
+
+# ==========================
+# OS Generated Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Uvicorn Reload Cache
+# ==========================
+.reload/
+# DATABASE
+*.db
+*.sqlite3
+*.sqlite
+
+# ==========================
+# IDE/Editor Extras
+# ==========================
+*.suo
+*.user
+*.userossc
+
+down_migration_script.sql
+*.dump
+*.sql.gz
+*.zip

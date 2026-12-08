@@ -1,0 +1,36 @@
+# --- Application Dependencies ---
+fastapi
+uvicorn
+requests
+httpx
+reportlab
+tzdata; sys_platform == "win32"
+pydantic
+python-dotenv
+python-multipart
+psycopg2-binary
+
+# --- Security & Auth ---
+PyJWT
+pwdlib[argon2]
+argon2-cffi
+cryptography
+slowapi
+
+# --- Validation ---
+pydantic[email]
+email-validator
+
+# --- gRPC / Protobuf ---
+grpcio
+grpcio-tools
+protobuf
+
+# --- Formatting & Linting Tools ---
+flake8
+pylint
+autopep8
+isort
+
+# --- CLI / Logging ---
+rich

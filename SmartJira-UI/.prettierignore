@@ -1,0 +1,11 @@
+node_modules/
+.nuxt/
+.vscode/
+.output/
+.data/
+.nitro/
+.cache/
+dist/
+coverage/
+package-lock.json
+public/
