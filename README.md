@@ -149,7 +149,7 @@ To populate the project dashboards and task lists with demo data, run a sync aga
 ### 3. Run the backend in the VS Code debugger
 
 1. Open the **repository root** in VS Code using **File → Open Folder**. You should see both `SmartJira-API` and `SmartJira-UI`.
-2. Create a folder named `.vscode` at the repository root. In it, create `launch.json` with the configuration below.
+2. Select the Python interpreter in `SmartJira-API/.venv` using **Python: Select Interpreter**. The repository includes the debugger configuration in `.vscode/launch.json`.
 3. Press **Ctrl+Shift+D**, select **Run FastAPI App**, then click the green triangle or press **F5**.
 4. Once the API starts, open [Swagger UI](http://localhost:8000/docs). [VS Code launch configurations](https://code.visualstudio.com/docs/debugtest/debugging-configuration)
 
@@ -170,8 +170,6 @@ To populate the project dashboards and task lists with demo data, run a sync aga
   ]
 }
 ~~~
-
-If you prefer to open **`SmartJira-API`** directly in VS Code, put `launch.json` in that folder's `.vscode` directory. Set `cwd` to `${workspaceFolder}` and `python` to `${workspaceFolder}/.venv/Scripts/python.exe`.
 
 You can also start the API from a PowerShell terminal in `SmartJira-API`.
 

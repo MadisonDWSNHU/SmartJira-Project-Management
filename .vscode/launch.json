@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run FastAPI App",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "app.main",
+      "python": "${workspaceFolder}/SmartJira-API/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/SmartJira-API",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
